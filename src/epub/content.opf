@@ -31,12 +31,12 @@
 		<dc:title id="title">Treasure Island</dc:title>
 		<meta property="file-as" refines="#title">Treasure Island</meta>
 		<dc:subject id="subject-1">Buried treasure--Fiction</dc:subject>
-		<dc:subject id="subject-2">Pirates--Fiction</dc:subject>
-		<dc:subject id="subject-3">Adventure and adventurers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Pirates--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008109300</meta>
+		<dc:subject id="subject-3">Adventure and adventurers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
 		<meta property="schema:genre">Adventure</meta>
